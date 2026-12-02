@@ -17,7 +17,7 @@ if [[ "${1:-}" == "--uninstall" ]]; then
 fi
 
 mkdir -p "$APP/Contents/MacOS" "$HOME/Library/LaunchAgents"
-swiftc -O -framework AppKit -o "$APP/Contents/MacOS/KeyLight" main.swift
+clang -Os -Wall -framework ApplicationServices -framework CoreFoundation -o "$APP/Contents/MacOS/KeyLight" keylight.c
 
 cat > "$APP/Contents/Info.plist" <<EOF
 <?xml version="1.0" encoding="UTF-8"?>
