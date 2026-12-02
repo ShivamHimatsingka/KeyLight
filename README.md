@@ -1,7 +1,20 @@
-# KeyLight
+<p align="center">
+  <img src="assets/logo.svg" width="160" alt="KeyLight logo">
+</p>
 
-**Control your MacBook's keyboard backlight with ⌘F1 / ⌘F2.** It's a ~50 KB
-background agent that replaces the usual Karabiner-Elements rule.
+<h1 align="center">KeyLight</h1>
+
+<p align="center">
+  <strong>Control your MacBook's keyboard backlight with ⌘F1 / ⌘F2.</strong><br>
+  A ~50 KB background agent that replaces the usual Karabiner-Elements rule.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ShivamHimatsingka/KeyLight/releases/latest"><img src="https://img.shields.io/github/v/release/ShivamHimatsingka/KeyLight" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-11%2B-blue" alt="macOS 11+">
+  <img src="https://img.shields.io/badge/RAM-~2.5%20MB-brightgreen" alt="~2.5 MB RAM">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ShivamHimatsingka/KeyLight" alt="MIT license"></a>
+</p>
 
 | Shortcut | Action |
 |---|---|

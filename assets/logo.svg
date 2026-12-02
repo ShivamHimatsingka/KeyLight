@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2f3a"/>
+      <stop offset="1" stop-color="#0d0f14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="512" cy="600" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#ffb347" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff9a2e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a404d"/>
+      <stop offset="1" stop-color="#22262e"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#454c5b"/>
+      <stop offset="1" stop-color="#2c313b"/>
+    </linearGradient>
+    <linearGradient id="sym" gradientUnits="userSpaceOnUse" x1="0" y1="360" x2="0" y2="580">
+      <stop offset="0" stop-color="#fff3d6"/>
+      <stop offset="1" stop-color="#ffc861"/>
+    </linearGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <clipPath id="squircle">
+      <rect x="64" y="64" width="896" height="896" rx="200"/>
+    </clipPath>
+  </defs>
+
+  <!-- icon tile -->
+  <rect x="64" y="64" width="896" height="896" rx="200" fill="url(#bg)"/>
+  <g clip-path="url(#squircle)">
+    <!-- backlight spilling out from under the key -->
+    <ellipse cx="512" cy="600" rx="380" ry="300" fill="url(#glow)"/>
+    <!-- keycap body -->
+    <rect x="232" y="262" width="560" height="560" rx="110" fill="#000" opacity="0.45" filter="url(#soft)"/>
+    <rect x="232" y="232" width="560" height="560" rx="110" fill="url(#cap)"/>
+    <!-- warm rim light along the key's lower edge -->
+    <rect x="232" y="232" width="560" height="560" rx="110" fill="none" stroke="#ffbf5e" stroke-opacity="0.55" stroke-width="6"/>
+    <!-- keycap top face -->
+    <rect x="276" y="262" width="472" height="460" rx="84" fill="url(#face)"/>
+    <rect x="276" y="262" width="472" height="460" rx="84" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="3"/>
+
+    <!-- subtle glow under the symbol -->
+    <path d="M 412 560 A 100 100 0 0 1 612 560" fill="none" stroke="#ffcf70" stroke-opacity="0.35" stroke-width="60" filter="url(#soft)"/>
+
+    <!-- keyboard-backlight symbol: half sun rising from a baseline -->
+    <g fill="none" stroke="url(#sym)" stroke-linecap="round">
+      <path d="M 412 560 A 100 100 0 0 1 612 560" stroke-width="34"/>
+      <line x1="372" y1="560" x2="652" y2="560" stroke-width="30"/>
+      <line x1="512" y1="364" x2="512" y2="410" stroke-width="28"/>
+      <line x1="400" y1="408" x2="427" y2="436" stroke-width="28"/>
+      <line x1="624" y1="408" x2="597" y2="436" stroke-width="28"/>
+      <line x1="346" y1="500" x2="382" y2="507" stroke-width="28"/>
+      <line x1="678" y1="500" x2="642" y2="507" stroke-width="28"/>
+    </g>
+  </g>
+</svg>
